@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+header {
+    background: #2196F3;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#menuBtn {
+    font-size: 24px;
+    border: none;
+    background: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Menú colapsable funcional */
+#menu {
+    background: #333;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+#menu.open {
+    max-height: 200px;
+}
+
+#menu ul {
+    list-style: none;
+}
+
+#menu li {
+    color: white;
+    padding: 15px;
+    border-bottom: 1px solid #444;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px gray;
+    transition: background 0.3s;
+}
+
+#touchArea {
+    margin-top: 15px;
+    padding: 40px;
+    background: #e0e0e0;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    user-select: none;
+    color: #333;
+}
+
+#fab {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    font-size: 30px;
+    background: #FF5722;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+}
+
+#themeBtn {
+    padding: 10px 15px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#resultado {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Estilos Modo Oscuro */
+body.dark {
+    background: #222;
+    color: white;
+}
+
+body.dark .card {
+    background: #333;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.5);
+}
+
+body.dark #touchArea {
+    background: #444;
+    color: white;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
